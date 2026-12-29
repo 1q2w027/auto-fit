@@ -1,0 +1,19 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+  body { width: 220px; font: 13px system-ui, sans-serif; margin: 12px; }
+  label { display: flex; gap: 8px; align-items: center; }
+  p { color: #666; margin: 8px 0 0; overflow-wrap: anywhere; }
+</style>
+<label><input type="checkbox" id="on" disabled> Fit on this site</label>
+<p id="host"></p>
+<label style="margin-top: 12px">Max image width
+  <select id="cap">
+    <option value="700">Small (700px)</option>
+    <option value="900">Medium (900px)</option>
+    <option value="1200">Large (1200px)</option>
+    <option value="0">Full column width</option>
+  </select>
+</label>
+<script src="../src/decide.js"></script>
+<script src="popup.js"></script>

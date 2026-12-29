@@ -1,0 +1,20 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+  .box { width: 600px; border: 1px solid #999; margin-bottom: 16px; }
+  .scroll { overflow-x: auto; }
+  .hidden { overflow: hidden; }
+  .row { display: flex; width: 1200px; }
+  .row img { flex: none; }
+  table { border-collapse: collapse; } td { border: 1px solid #999; white-space: nowrap; }
+</style>
+<div class="box"><img id="poster" src="poster.svg"></div>
+<div class="box"><img id="attr" src="poster.svg" width="1600" height="900"></div>
+<div class="box hidden"><img id="clipped" src="poster.svg"></div>
+<div class="box"><img id="small" src="poster.svg" width="300"></div>
+<div class="box"><table id="fixed" width="1400"><tr><td>Fixed-width</td><td>table</td></tr></table></div>
+<div class="box"><table id="nowrap"><tr><td>A table with very long content that never wraps, a table with very long content that never wraps, very long content</td></tr></table></div>
+<div class="box"><iframe id="frame" width="1200" height="600" srcdoc="video"></iframe></div>
+<div class="box scroll"><table id="scrolltable" width="1400"><tr><td>Scrolling table</td></tr></table></div>
+<div class="box scroll"><div class="row"><img id="strip" src="poster.svg" width="300"><img src="poster.svg" width="300"><img src="poster.svg" width="300"></div></div>
+<div class="box hidden"><div class="swiper"><div class="row"><img id="slide" src="poster.svg" width="900"></div></div></div>
